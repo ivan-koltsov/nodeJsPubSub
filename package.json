@@ -1,0 +1,27 @@
+{
+  "name": "nodejspubsub",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivan-koltsov/nodeJsPubSub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ivan-koltsov/nodeJsPubSub/issues"
+  },
+  "homepage": "https://github.com/ivan-koltsov/nodeJsPubSub#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.0.8",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6"
+  }
+}
